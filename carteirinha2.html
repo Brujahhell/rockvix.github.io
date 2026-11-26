@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<title>Consulta estudantil — Demonstração</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#333;font-family:Arial,Helvetica,sans-serif}
+header{height:105px;padding:22px 26px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eee}
+.brand{display:flex;align-items:center;gap:10px;color:#23658e;font-weight:bold;font-size:24px}.brandmark{width:45px;height:45px;border:5px solid #3180b4;border-radius:50%;display:grid;place-items:center;color:#3180b4;font-size:20px}
+.icons{display:flex;gap:18px;color:#90a4b2;font-size:34px}.page{max-width:850px;margin:70px auto 0;padding:0 24px}.heading{text-align:center;color:#2787c7;font-size:36px;font-weight:300;margin-bottom:32px}
+.notice{background:#d9edf7;border:1px solid #bce8f1;color:#31708f;padding:25px 30px;font-size:20px;line-height:1.55;margin-bottom:38px}
+.panel{border:1px solid #ddd;background:#f5f5f5;padding:18px 20px;margin-bottom:35px}.panel label{display:block;font-size:21px;font-weight:bold;margin-bottom:14px}.panel input{width:100%;font-size:20px;padding:15px;border:1px solid #ccc;background:white;color:#555}.panel button{padding:13px 24px;border:0;background:#55b8d5;color:white;font-size:20px;cursor:pointer}
+.status{text-align:center;color:#397c40;margin:30px 0 42px}.check{margin:auto;border:13px solid #397c40;border-radius:50%;width:110px;height:110px;display:grid;place-items:center;color:#397c40;font-size:60px;font-weight:bold}.status h2{font-size:24px;margin-top:15px}
+.student{border:1px solid #ddd;border-radius:7px;padding:14px;font-size:21px;line-height:1.6;margin-bottom:60px}.student strong{font-weight:bold}.demo{position:fixed;top:0;left:0;right:0;background:#8a4d12;color:#fff;text-align:center;font-size:12px;font-weight:bold;letter-spacing:.8px;padding:7px;z-index:10}
+footer{background:#edf5fa;display:flex;justify-content:space-around;padding:35px 15px;color:#327db7;text-align:center;font-size:16px}footer div{padding:10px}
+@media(max-width:600px){header{height:100px;padding:18px}.brand{font-size:21px}.page{margin-top:55px;padding:0 22px}.heading{font-size:32px}.notice{font-size:19px;padding:23px 25px}.student{font-size:20px}.icons{font-size:28px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img alt="Rockvix-rodapé" src="carteirinha/img.png"/></div>
+  <div class="icons" aria-hidden="true">⌕　☰</div>
+</header>
+<main class="page">
+  <div class="heading">carteirinha</div>
+  <div class="notice">Para validar a carteirinha de estudante, digite no campo abaixo o código de validação impresso no verso da carteirinha.</div>
+  <div class="panel"><label for="code">Código de Consulta:</label><input id="code" value="1792441107272-33" readonly><button type="button">Consultar</button></div>
+  <div class="status"><div class="check">✓</div><h2>CARTEIRINHA VÁLIDA</h2></div>
+  <section class="student">
+    <div><strong>RA:</strong> 23341225-4</div>
+    <div><strong>Aluno:</strong> Vinicius Tozzi Lemos</div>
+    <div><strong>Curso:</strong> SUPERIOR EM MARKETING</div>
+    <div><strong>Validade informada:</strong> 26/06/2027</div>
+  </section>
+</main>
+<footer><div>⌖<br>Onde Estudar</div><div>☎<br>Atendimento</div></footer>
+</body>
+</html>
